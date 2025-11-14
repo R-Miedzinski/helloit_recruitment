@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RouletteResource" load_steps=9 format=3 uid="uid://bv3kd7mkp25uu"]
+
+[ext_resource type="Script" uid="uid://biekkim5vac71" path="res://resources/roulette_resource.gd" id="1_htc4d"]
+[ext_resource type="Script" uid="uid://dmaxsthnfkkna" path="res://resources/wedge_resource.gd" id="2_kafdk"]
+[ext_resource type="Resource" uid="uid://dui2dpjffu8r" path="res://resources/wedges/block_1.tres" id="4_uxi8w"]
+[ext_resource type="Resource" uid="uid://ci52sa2ad6hri" path="res://resources/wedges/heal2_1.tres" id="4_wnkbj"]
+[ext_resource type="Resource" uid="uid://bkj3x6d1msdqx" path="res://resources/wedges/move1_2.tres" id="5_wnkbj"]
+[ext_resource type="Resource" uid="uid://bt48m1dlw1ena" path="res://resources/wedges/attack2_1.tres" id="6_6wfjt"]
+[ext_resource type="Resource" uid="uid://cwjuib3q1qybh" path="res://resources/wedges/attack1_2.tres" id="7_843lh"]
+[ext_resource type="Resource" uid="uid://b0hnj2kcbfte5" path="res://resources/wedges/move2_1.tres" id="7_qjpcv"]
+
+[resource]
+script = ExtResource("1_htc4d")
+min_spins = 3
+max_spin_speed = 2880.0
+acceleration = 1000.0
+dumpening_percent = 0.5
+radius = 200.0
+selection_offset = 90.0
+wedges_configuration = Array[ExtResource("2_kafdk")]([ExtResource("5_wnkbj"), ExtResource("7_843lh"), ExtResource("4_wnkbj"), ExtResource("6_6wfjt"), ExtResource("7_qjpcv"), ExtResource("4_uxi8w")])
+metadata/_custom_type_script = "uid://biekkim5vac71"

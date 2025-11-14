@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3 uid="uid://f03oy53fq5l7"]
+
+[ext_resource type="Script" uid="uid://dhnxqps6r2kob" path="res://scripts/wedge.gd" id="1_bnf4i"]
+
+[node name="Wedge" type="Polygon2D"]
+color = Color(1, 1, 0, 1)
+polygon = PackedVector2Array(-1, -1, 1, -1, 0, 0)
+script = ExtResource("1_bnf4i")
+
+[node name="Label" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 12
+
+[node name="Border" type="Line2D" parent="."]
+width = 1.0
+default_color = Color(0, 0, 0, 1)

@@ -1,0 +1,42 @@
+[gd_scene load_steps=10 format=3 uid="uid://b7y7ae8pi1a02"]
+
+[ext_resource type="Script" uid="uid://wfllhd8ry6as" path="res://scripts/roulette.gd" id="1_x8m2p"]
+[ext_resource type="Resource" uid="uid://bkj3x6d1msdqx" path="res://resources/wedges/move1_2.tres" id="2_iqt6o"]
+[ext_resource type="Script" uid="uid://7oixad5w2fpb" path="res://scripts/wedges_container.gd" id="2_uqyis"]
+[ext_resource type="Resource" uid="uid://c4wved0rjt1ae" path="res://resources/wedges/attack1_1.tres" id="3_dnls6"]
+[ext_resource type="Resource" uid="uid://dui2dpjffu8r" path="res://resources/wedges/block_1.tres" id="4_k6evh"]
+[ext_resource type="Resource" uid="uid://cwjuib3q1qybh" path="res://resources/wedges/attack1_2.tres" id="5_gils2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_f75s3"]
+radius = 20.0
+
+[sub_resource type="Gradient" id="Gradient_uqyis"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.6875)
+colors = PackedColorArray(0.0368652, 0.0368652, 0.0368652, 0.963135, 1, 1, 1, 0)
+metadata/_snap_enabled = true
+metadata/_snap_count = 16
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_u4f06"]
+gradient = SubResource("Gradient_uqyis")
+width = 40
+height = 40
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
+[node name="Roulette" type="AnimatableBody2D"]
+script = ExtResource("1_x8m2p")
+max_spin_speed = 2880.0
+acceleration = 1000.0
+dumpening_percent = 0.5
+radius = 300.0
+wedges_configuration = Array[Object]([ExtResource("2_iqt6o"), ExtResource("3_dnls6"), ExtResource("4_k6evh"), ExtResource("5_gils2"), ExtResource("2_iqt6o")])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_f75s3")
+
+[node name="Background" type="Sprite2D" parent="."]
+texture = SubResource("GradientTexture2D_u4f06")
+
+[node name="WedgesContainer" type="Node2D" parent="."]
+script = ExtResource("2_uqyis")

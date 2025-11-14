@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="WedgeResource" load_steps=2 format=3 uid="uid://dqtxsu3x2xfqr"]
+
+[ext_resource type="Script" uid="uid://dmaxsthnfkkna" path="res://resources/wedge_resource.gd" id="1_4jnup"]
+
+[resource]
+script = ExtResource("1_4jnup")
+segments = 3
+color = Color(0.254902, 0.415686, 0.8, 1)
+effect = 5
+payload = "Shocking Grasp"
+metadata/_custom_type_script = "uid://dmaxsthnfkkna"

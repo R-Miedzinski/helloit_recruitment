@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RouletteResource" load_steps=5 format=3 uid="uid://bnl31xcfpgp87"]
+
+[ext_resource type="Script" uid="uid://biekkim5vac71" path="res://resources/roulette_resource.gd" id="1_n10po"]
+[ext_resource type="Script" uid="uid://dmaxsthnfkkna" path="res://resources/wedge_resource.gd" id="2_kqnr5"]
+[ext_resource type="Resource" uid="uid://c4wved0rjt1ae" path="res://resources/wedges/attack1_1.tres" id="3_f5sk2"]
+[ext_resource type="Resource" uid="uid://cu3oyfojx6o42" path="res://resources/wedges/move1_1.tres" id="4_n10po"]
+
+[resource]
+script = ExtResource("1_n10po")
+min_spins = 3
+max_spin_speed = 360.0
+acceleration = 100.0
+dumpening_percent = 0.5
+radius = 175.0
+selection_offset = 90.0
+wedges_configuration = Array[ExtResource("2_kqnr5")]([ExtResource("3_f5sk2"), ExtResource("4_n10po"), ExtResource("3_f5sk2"), ExtResource("4_n10po")])
+metadata/_custom_type_script = "uid://biekkim5vac71"

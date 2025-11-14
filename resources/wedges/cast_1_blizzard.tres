@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="WedgeResource" load_steps=2 format=3 uid="uid://cq8dovdte6gkg"]
+
+[ext_resource type="Script" uid="uid://dmaxsthnfkkna" path="res://resources/wedge_resource.gd" id="1_xn4nj"]
+
+[resource]
+script = ExtResource("1_xn4nj")
+segments = 1
+color = Color(0.756863, 0.901961, 1, 1)
+effect = 5
+payload = "Blizzard"
+metadata/_custom_type_script = "uid://dmaxsthnfkkna"

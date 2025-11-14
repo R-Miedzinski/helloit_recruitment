@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RouletteResource" load_steps=9 format=3 uid="uid://dge7a40r648ow"]
+
+[ext_resource type="Script" uid="uid://biekkim5vac71" path="res://resources/roulette_resource.gd" id="1_ojw4x"]
+[ext_resource type="Script" uid="uid://dmaxsthnfkkna" path="res://resources/wedge_resource.gd" id="2_mhc8i"]
+[ext_resource type="Resource" uid="uid://d3mwjq3nncie3" path="res://resources/wedges/cast_2_magic_missile.tres" id="4_4v2ty"]
+[ext_resource type="Resource" uid="uid://dui2dpjffu8r" path="res://resources/wedges/block_1.tres" id="4_pprdd"]
+[ext_resource type="Resource" uid="uid://4t0p7fum1xg1" path="res://resources/wedges/cast_1_fireball.tres" id="5_myd8p"]
+[ext_resource type="Resource" uid="uid://dqtxsu3x2xfqr" path="res://resources/wedges/cast_3_shocking_grasp.tres" id="6_58bu5"]
+[ext_resource type="Resource" uid="uid://cq8dovdte6gkg" path="res://resources/wedges/cast_1_blizzard.tres" id="7_4pcak"]
+[ext_resource type="Resource" uid="uid://ci52sa2ad6hri" path="res://resources/wedges/heal2_1.tres" id="8_t5wd4"]
+
+[resource]
+script = ExtResource("1_ojw4x")
+min_spins = 10
+max_spin_speed = 7200.0
+acceleration = 2000.0
+dumpening_percent = 0.3
+radius = 275.0
+selection_offset = 90.0
+wedges_configuration = Array[ExtResource("2_mhc8i")]([ExtResource("4_pprdd"), ExtResource("4_4v2ty"), ExtResource("5_myd8p"), ExtResource("6_58bu5"), ExtResource("7_4pcak"), ExtResource("8_t5wd4")])
+metadata/_custom_type_script = "uid://biekkim5vac71"

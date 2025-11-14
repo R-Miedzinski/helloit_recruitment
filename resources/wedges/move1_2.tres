@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="WedgeResource" load_steps=2 format=3 uid="uid://bkj3x6d1msdqx"]
+
+[ext_resource type="Script" uid="uid://dmaxsthnfkkna" path="res://resources/wedge_resource.gd" id="1_nn6cf"]
+
+[resource]
+script = ExtResource("1_nn6cf")
+segments = 2
+color = Color(0.294118, 0.54902, 0.886275, 1)
+effect = 2
+payload = "1"
+metadata/_custom_type_script = "uid://dmaxsthnfkkna"

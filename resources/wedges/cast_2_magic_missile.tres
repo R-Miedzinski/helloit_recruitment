@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="WedgeResource" load_steps=2 format=3 uid="uid://d3mwjq3nncie3"]
+
+[ext_resource type="Script" uid="uid://dmaxsthnfkkna" path="res://resources/wedge_resource.gd" id="1_eelbc"]
+
+[resource]
+script = ExtResource("1_eelbc")
+segments = 2
+color = Color(0.698039, 0.333333, 0.741176, 1)
+effect = 5
+payload = "Magic Missile"
+metadata/_custom_type_script = "uid://dmaxsthnfkkna"
